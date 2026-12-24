@@ -2,11 +2,11 @@
 
 An open, source-linked dataset of official 2026 and 2027 background-music tariffs published by performing rights organizations (PROs) and neighboring-rights bodies across 14 countries, together with each jurisdiction's published position on purely AI-generated music.
 
-Maintained by [Melodiza Ltd](https://melodiza.com) (Companies House CRN 17187133, London) under a **CC-BY-4.0** license.
+Maintained by [Melodiza Ltd](https://melodiza.com) (Companies House CRN 17187133, London) and [Arno Villareal](https://www.linkedin.com/in/arnovillareal) under a **CC-BY-4.0** license.
 
 - **Data files**: `data/pro_music_tariffs_2026.csv` and `data/pro_music_tariffs_2026.json`
-- **Hugging Face mirror**: `[INSERT_HF_DATASET_URL]`
-- **Zenodo PDF report & DOI**: `[INSERT_ZENODO_DOI_URL]`
+- **Hugging Face mirror**: https://huggingface.co/datasets/melodiza/commercial-music-licensing-tariffs-2026
+- **Zenodo PDF report & DOI**: https://doi.org/10.5281/zenodo.25594008
 
 ## Why this dataset exists
 
@@ -89,8 +89,9 @@ If you use this dataset in research, journalism, or software documentation:
   month        = dec,
   publisher    = {Zenodo},
   version      = {1.0.0},
+  doi          = {10.5281/zenodo.25594008},
   license      = {CC-BY-4.0},
-  url          = {https://melodiza.com}
+  url          = {https://doi.org/10.5281/zenodo.25594008}
 }
 ```
 
